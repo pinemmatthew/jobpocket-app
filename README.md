@@ -16,15 +16,18 @@ A Kotlin/Jetpack Compose Android app that searches the public IEEE Computer Soci
 - Android Autofill Service
 - Local application history
 
-## Open in the cloud
-
-1. Create a GitHub repository.
-2. Upload this folder.
-3. Open the repository in Android Studio Cloud or another Android-capable cloud workspace.
-4. Sync Gradle and run on an emulator.
+Open this link on your phone: [GitHub release link]
+Tap the app-debug.apk file to download it
+Tap the downloaded file to install — allow the "unknown sources" permission if it asks
+Open it up and let me know what you think!
 
 ## Important
+
+It's basically a work in progress app, so expect a lot of rough edges when using it. 
 
 The IEEE Career Center does not advertise a public job-search API. This MVP conservatively parses public search-result pages. A site redesign or access-policy change may require updating `JobSources.kt`. Before publishing commercially, obtain permission or a documented feed/API.
 
 Android periodic work is inexact and may run later than the requested six-hour interval because of battery optimization.
+
+
+
